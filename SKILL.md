@@ -1,3 +1,8 @@
+---
+name: gemini-3-pro-image-generator
+description: Generate high-quality images using Google Gemini 3 Pro Image Preview model. Use when asked to create AI images, logos, mockups, illustrations, or visual content.
+---
+
 # Gemini 3 Pro Image Generator
 
 Generate high-quality images using Google's Gemini 3 Pro Image Preview model directly from Claude Code.
